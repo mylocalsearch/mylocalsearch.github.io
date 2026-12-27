@@ -10,10 +10,9 @@
 body{margin:0;background:#fff;color:var(--ink);font:16px/1.6 "Noto Sans KR","Malgun Gothic","Apple SD Gothic Neo",sans-serif;word-break:keep-all;overflow-wrap:anywhere}
 .sitesPad body{background:linear-gradient(#e8f2fb 28px,#fff 28px)}
 .in{max-width:900px;margin:auto;padding:0 20px}p,h1,h2,h3{margin:0}
-.hero{background:#e8f2fb;color:var(--navy);padding:34px 0 150px}
-.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:18px}.brand img{width:38px;height:38px;border-radius:9px;background:#fff}
-.lead{display:flex;align-items:flex-end;justify-content:space-between;gap:18px 32px;flex-wrap:wrap;margin-top:22px}
-h1{font-size:clamp(27px,4.4vw,38px);line-height:1.35;letter-spacing:-.03em}h1 mark{background:var(--mark);color:var(--ink);padding:0 .14em;border-radius:3px}
+.hero{background:#e8f2fb;color:var(--navy);padding:26px 0 146px}
+.lead{display:flex;align-items:center;gap:14px 16px}.lead>img{flex:none;width:60px;height:60px;border-radius:13px;background:#fff}.ti{flex:1;min-width:0}.brand{font-weight:700;font-size:16px;color:var(--blue)}
+h1{font-size:27px;line-height:1.35;letter-spacing:-.03em}h1 mark{background:var(--mark);color:var(--ink);padding:0 .14em;border-radius:3px}
 .get{display:grid;gap:7px;justify-items:center}.get small{color:var(--mute);font-size:13px}
 .btn{display:block;background:var(--blue);color:#fff;text-decoration:none;font-weight:700;font-size:17px;padding:12px 26px;border-radius:8px;white-space:nowrap}.btn:hover{background:#00508f}
 a:focus-visible,summary:focus-visible{outline:3px solid #f5a623;outline-offset:2px}
@@ -27,10 +26,10 @@ h3{font-size:17px;line-height:1.4}.f p{font-size:14px;color:var(--mute);line-hei
 .box ol,.box ul{margin:0;padding-left:20px}.box li+li{margin-top:7px}
 details{margin-top:10px}summary{cursor:pointer;font-size:14px;color:var(--mute)}details p{font-size:14px;color:var(--mute)}code{font-size:12px}
 footer{text-align:center;padding:30px 0 22px;font-size:13px;color:var(--mute)}
-@media(max-width:700px){.f{grid-template-columns:1fr;gap:14px}.two{grid-template-columns:1fr}.hero{padding:22px 0 84px}figure{margin-top:-62px}.get{width:100%;justify-items:stretch;text-align:center}section{margin-top:30px}}
+@media(max-width:800px){h1{font-size:21px}}
+@media(max-width:700px){.f{grid-template-columns:1fr;gap:14px}.two{grid-template-columns:1fr}.hero{padding:16px 0 80px}.lead{flex-wrap:wrap}.lead>img{width:52px;height:52px}h1{font-size:min(27px,calc((100vw - 112px)/14))}figure{margin-top:-62px}.get{width:100%;justify-items:stretch;text-align:center}section{margin-top:30px}}
 </style></head>
-<body><header class="hero"><div class="in"><div class="brand"><img src="./icon.png" alt="" width="38" height="38">LocalSearch</div>
-<div class="lead"><h1>내 PC 파일,<br><mark>이름과 내용</mark>으로 찾기</h1><div class="get"><a class="btn" href="./dl/LocalSearch_v1.1.1.zip" download>PC판 다운로드</a><small>v1.1.1 · Windows 10·11 (64비트) · zip 약 37MB</small></div></div></div></header>
+<body><header class="hero"><div class="in"><div class="lead"><img src="./icon.png" alt="" width="60" height="60"><div class="ti"><div class="brand">LocalSearch</div><h1>내 PC 파일, <mark>이름과 내용</mark>으로 찾기</h1></div><div class="get"><a class="btn" href="./dl/LocalSearch_v1.1.1.zip" download>PC판 다운로드</a><small>v1.1.1 · Windows 10·11 (64비트) · zip 약 37MB</small></div></div></div></header>
 <main class="in">
 <figure><a href="./screen.png"><img src="./screen.png" width="1180" height="640" alt="여행 예산으로 검색해 이름이나 내용이 맞는 파일 4개와 일치 문구 미리보기가 나온 LocalSearch 화면"></a><figcaption>"여행 예산" 검색: 이름에 없어도 내용에 있으면 찾습니다. (가상 파일)</figcaption></figure>
 <section><h2>주요 기능</h2><ul class="f">
