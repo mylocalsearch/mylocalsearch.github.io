@@ -21,26 +21,25 @@ figure{margin:-120px 0 0}figure img{display:block;width:100%;height:auto;border-
 figcaption{margin-top:10px;font-size:14px;color:var(--mute);text-align:center}
 h2{font-size:21px;letter-spacing:-.02em;color:var(--navy);margin-bottom:14px}section{margin-top:38px}
 .f{display:grid;grid-template-columns:repeat(3,1fr);gap:22px 26px;margin:0;padding:0;list-style:none}
-.f li{border-top:2px solid var(--navy);padding-top:12px}.f svg{display:block;width:26px;height:26px;fill:none;stroke:var(--blue);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;margin-bottom:6px}
-h3{font-size:17px;line-height:1.4}.f p{font-size:15px;color:var(--mute);line-height:1.5}
+.f li{border-top:2px solid var(--navy);padding-top:12px}.f svg{flex:none;width:24px;height:24px;fill:none;stroke:var(--blue);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}.f h3{display:flex;align-items:center;gap:8px}
+h3{font-size:17px;line-height:1.4}.f p{font-size:14px;color:var(--mute);line-height:1.5;margin-top:4px;white-space:nowrap;letter-spacing:-.01em}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:16px}.box{background:#fff;border:1px solid var(--line);border-radius:10px;padding:20px 22px;font-size:15px}.box h2{font-size:18px;margin-bottom:8px}
 .box ol,.box ul{margin:0;padding-left:20px}.box li+li{margin-top:7px}
 details{margin-top:10px}summary{cursor:pointer;font-size:14px;color:var(--mute)}details p{font-size:14px;color:var(--mute)}code{font-size:12px}
 footer{text-align:center;padding:30px 0 22px;font-size:13px;color:var(--mute)}
-@media(max-width:700px){.f{grid-template-columns:1fr 1fr;gap:18px 16px}.two{grid-template-columns:1fr}.hero{padding:22px 0 84px}figure{margin-top:-62px}.get{width:100%;justify-items:stretch;text-align:center}section{margin-top:30px}}
-@media(max-width:340px){.f{grid-template-columns:1fr}}
+@media(max-width:700px){.f{grid-template-columns:1fr;gap:14px}.two{grid-template-columns:1fr}.hero{padding:22px 0 84px}figure{margin-top:-62px}.get{width:100%;justify-items:stretch;text-align:center}section{margin-top:30px}}
 </style></head>
 <body><header class="hero"><div class="in"><div class="brand"><img src="./icon.png" alt="" width="38" height="38">LocalSearch</div>
 <div class="lead"><h1>내 PC 파일,<br><mark>이름과 내용</mark>으로 찾기</h1><div class="get"><a class="btn" href="./dl/LocalSearch_v1.1.1.zip" download>PC판 다운로드</a><small>v1.1.1 · Windows 10·11 (64비트) · zip 약 37MB</small></div></div></div></header>
 <main class="in">
 <figure><a href="./screen.png"><img src="./screen.png" width="1180" height="640" alt="여행 예산으로 검색해 이름이나 내용이 맞는 파일 4개와 일치 문구 미리보기가 나온 LocalSearch 화면"></a><figcaption>"여행 예산" 검색: 이름에 없어도 내용에 있으면 찾습니다. (가상 파일)</figcaption></figure>
 <section><h2>주요 기능</h2><ul class="f">
-<li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l5 5"/></svg><h3>파일 이름 검색</h3><p>여러 단어 AND·OR, "구절" 검색, 수정일 필터</p></li>
-<li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h8l4 4v14H6zM14 3v4h4M9 12h6M9 16h6"/></svg><h3>문서 내용 검색</h3><p>PDF, Word, Excel, PowerPoint, HWP, HWPX, 텍스트</p></li>
-<li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 18h16"/><path d="M4 12h5M17 12h3"/><rect x="10.5" y="9.5" width="5" height="5"/></svg><h3>찾은 위치 표시</h3><p>PDF 페이지, Excel 셀, 문단 위치와 일치 문구</p></li>
-<li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M9 7V4h6v3M6 7l1 14h10l1-14M10 11v6M14 11v6"/></svg><h3>임시파일 정리</h3><p>바로 지우지 않고 휴지통으로 이동</p></li>
-<li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h6l2 2h10v12H3zM8 16v-3M12 16v-5M16 16v-2"/></svg><h3>폴더 용량 정리</h3><p>폴더별 용량과 정리 순서, 프로그램 제거</p></li>
-<li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v6M9 6.5L12 9.5l3-3M12 21v-6M9 17.5l3-3 3 3M4 12h16"/></svg><h3>파일 용량 감소</h3><p>원본은 두고 무손실 사본 만들기</p></li>
+<li><h3><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l5 5"/></svg>파일 이름 검색</h3><p>AND·OR, "구절" 검색, 수정일 필터</p></li>
+<li><h3><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h8l4 4v14H6zM14 3v4h4M9 12h6M9 16h6"/></svg>문서 내용 검색</h3><p>PDF·Word·Excel·PPTX·HWP(X)·텍스트</p></li>
+<li><h3><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 18h16"/><path d="M4 12h5M17 12h3"/><rect x="10.5" y="9.5" width="5" height="5"/></svg>찾은 위치 표시</h3><p>페이지·셀·문단 위치와 일치 문구</p></li>
+<li><h3><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M9 7V4h6v3M6 7l1 14h10l1-14M10 11v6M14 11v6"/></svg>임시파일 정리</h3><p>바로 지우지 않고 휴지통으로 이동</p></li>
+<li><h3><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h6l2 2h10v12H3zM8 16v-3M12 16v-5M16 16v-2"/></svg>폴더 용량 정리</h3><p>폴더별 용량과 정리 순서, 프로그램 제거</p></li>
+<li><h3><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v6M9 6.5L12 9.5l3-3M12 21v-6M9 17.5l3-3 3 3M4 12h16"/></svg>파일 용량 감소</h3><p>원본은 두고 무손실 사본 만들기</p></li>
 </ul></section>
 <section class="two"><div class="box"><h2>설치</h2><ol><li>zip 압축을 풀고 <b>LocalSearch_Setup_1.1.1.exe</b>를 실행합니다.</li><li>"Windows의 PC 보호" 창이 나오면 [추가 정보] → [실행]을 누릅니다. 코드 서명이 없어 나오는 안내입니다.</li></ol>
 <details><summary>받은 파일이 맞는지 확인 (SHA-256)</summary><p>압축을 푼 exe의 값:<br><code>bdf4d3d11234b46aaac1f0690c9bf1c11a79eb9d14973ade9451143a58ae9fba</code><br>PowerShell: <code>Get-FileHash .\LocalSearch_Setup_1.1.1.exe</code></p></details></div>
