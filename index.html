@@ -35,5 +35,13 @@ footer{text-align:center;padding:14px 0}
 <section><h2>설치</h2><ol><li>zip 압축을 풀고 <b>LocalSearch_Setup_1.1.1.exe</b>를 실행합니다.</li><li>"Windows의 PC 보호" 창이 나오면 [추가 정보] → [실행]을 누릅니다. 코드 서명이 없어 나오는 안내입니다.</li></ol>
 <details><summary>받은 파일이 맞는지 확인 (SHA-256)</summary><p class="m">압축을 푼 exe의 값:<br><code>bdf4d3d11234b46aaac1f0690c9bf1c11a79eb9d14973ade9451143a58ae9fba</code><br>PowerShell: <code>Get-FileHash .\LocalSearch_Setup_1.1.1.exe</code></p></details></section>
 <section><h2>알아 두기</h2><p class="m">검색 색인은 이 PC에만 저장됩니다. 공용 PC에서는 쓴 뒤 [색인 지우기]를 누르세요.<br>구형 DOC·XLS·PPT, 암호 문서, 스캔 이미지는 내용 검색이 안 됩니다.</p></section>
-<footer><small>© 2026 Jay</small></footer>
+<footer><small>© 2026 Jay · Open Dec 27, 2026<span id="visit"></span></small></footer>
+<script>
+/* 접속자 수: 한 브라우저를 하루 한 번만 센다 (한국 시간). 숫자만 올리고 다른 내용은 보내지 않음. 카운터: abacus.jasoncameron.dev */
+(()=>{const H=location.hostname;if(H!=='mylocalsearch.github.io')return;
+ const day=new Date(Date.now()+324e5).toISOString().slice(0,10).replace(/-/g,''),K='visit_day';let seen='';try{seen=localStorage.getItem(K)||''}catch{}
+ const m=seen===day?'get':'hit',n=k=>fetch(`https://abacus.jasoncameron.dev/${m}/${H}/${k}`,{cache:'no-store',credentials:'omit',referrerPolicy:'no-referrer'}).then(r=>r.status===404?0:r.ok?r.json().then(j=>+j.value):Promise.reject(r.status));
+ Promise.all([n('d'+day),n('total')]).then(([d,a])=>{if(m==='hit')try{localStorage.setItem(K,day)}catch{}
+  document.getElementById('visit').textContent=` · Today ${d.toLocaleString()} · Total ${a.toLocaleString()}`}).catch(()=>{})})();
+</script>
 </main></body></html>
